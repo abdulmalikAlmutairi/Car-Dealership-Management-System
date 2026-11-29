@@ -153,17 +153,17 @@ public:
         }
     }
 
-    void printToFile(ofstream &file)
+    void printToFile(ofstream& file)
     {
         Node* temp = head;
 
         while (temp != nullptr)
         {
             file << temp->data.id << "|"
-                 << temp->data.brand << "|"
-                 << temp->data.model << "|"
-                 << temp->data.year << "|"
-                 << temp->data.price << endl;
+                << temp->data.brand << "|"
+                << temp->data.model << "|"
+                << temp->data.year << "|"
+                << temp->data.price << endl;
 
             temp = temp->next;
         }
@@ -314,7 +314,7 @@ public:
         return true;
     }
 
-    bool pop(Car &c)
+    bool pop(Car& c)
     {
         if (isEmpty())
             return false;
@@ -330,15 +330,15 @@ public:
         push(c);
     }
 
-    void save(ofstream &file)
+    void save(ofstream& file)
     {
         for (int i = 0; i <= top; i++)
         {
             file << sales[i].id << "|"
-                 << sales[i].brand << "|"
-                 << sales[i].model << "|"
-                 << sales[i].year << "|"
-                 << sales[i].price << endl;
+                << sales[i].brand << "|"
+                << sales[i].model << "|"
+                << sales[i].year << "|"
+                << sales[i].price << endl;
         }
     }
 };
